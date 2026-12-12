@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Doghmane
+# 👋 Bonjour, je suis Daoud Doghmane
 
 ### Développeur Fullstack | TypeScript · React · Node.js · Flutter
 
