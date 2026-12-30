@@ -1,27 +1,47 @@
-# 👋 Bonjour, je suis Daoud Doghmane
+# Bonjour, je suis Daoud Doghmane
 
-### Développeur Fullstack | React · TypeScript · Node.js · Flutter
+### Développeur Full Stack | TypeScript · React · Node.js · Laravel
 
-Je développe des applications web et mobiles complètes, du frontend au backend. Je m'intéresse particulièrement à la conception d'API, aux bases de données, à la sécurité et à la qualité logicielle.
+Je conçois et développe des applications web et mobiles, du frontend au backend.
+
+Je m'intéresse particulièrement à la conception d'API REST, à la modélisation des données, à la sécurité, aux tests automatisés et à la qualité logicielle.
 
 📍 Marseille, France
 
-## 🚀 Mes projets principaux
+---
 
-### 🦁 ZooManager — Gestion de zoo et biodiversité
+## Projets principaux
 
-Application Fullstack avec un espace d'administration destiné aux équipes du zoo et un espace visiteurs consacré à la découverte des espèces et à la biodiversité.
+### CRM Nova Pro — Application de gestion commerciale
 
-- Gestion des animaux et des données.
-- Gestion des accès selon les rôles.
-- Espace pédagogique destiné aux visiteurs.
-- Architecture frontend/backend.
+Application CRM développée avec Laravel permettant de gérer les prospects, les clients et les activités commerciales.
 
-**Technologies :** React, TypeScript, Node.js, Express, MySQL, Redis.
+- Gestion des prospects et des clients.
+- Conversion d'un prospect en client avec conservation de l'historique.
+- Gestion des activités : appels, e-mails, rendez-vous et tâches.
+- Suivi des échéances, priorités et statuts.
+- Validation des données et protection des opérations métier.
+- Tests automatisés avec PHPUnit.
 
-[Voir le projet ZooManager](https://github.com/ddoghmane/ZooManager)
+**Technologies :** PHP, Laravel, MySQL, Blade, Tailwind CSS, PHPUnit.
 
-### 💬 Flutter Realtime Chat — Messagerie en temps réel
+[Voir CRM Nova Pro](https://github.com/ddoghmane/laravel-crm)
+
+### France Réelle — Observatoire cartographique des territoires
+
+Application cartographique et statistique consacrée aux territoires français.
+
+- Cartographie interactive des territoires.
+- Intégration des données administratives du COG 2026.
+- Exploitation de données territoriales et démographiques.
+- API backend pour consulter les indicateurs.
+- Visualisation des données à différentes échelles géographiques.
+
+**Technologies :** Vue.js, JavaScript, Node.js, Express, MongoDB, Leaflet, Chart.js.
+
+[Voir France Réelle](https://github.com/ddoghmane/france-reelle)
+
+### Flutter Realtime Chat — Messagerie en temps réel
 
 Application mobile de messagerie avec communication en temps réel et gestion des conversations.
 
@@ -34,9 +54,9 @@ Application mobile de messagerie avec communication en temps réel et gestion de
 
 **Technologies :** Flutter, Dart, Node.js, Express, Socket.IO, MongoDB.
 
-[Voir le projet Flutter Realtime Chat](https://github.com/ddoghmane/flutter-realtime-chat)
+[Voir Flutter Realtime Chat](https://github.com/ddoghmane/flutter-realtime-chat)
 
-### 🌿 Chemins Spirituels — Application mobile
+### Chemins Spirituels — Application mobile
 
 Application Flutter connectée à une API Node.js avec recherche de contenus et favoris personnels.
 
@@ -46,17 +66,30 @@ Application Flutter connectée à une API Node.js avec recherche de contenus et 
 - API sécurisée avec JWT.
 - Tests automatisés.
 
-**Technologies :** Flutter, Dart, Node.js, Express, MongoDB.
+**Technologies :** Flutter, Dart, Node.js, Express, MongoDB, JWT.
 
-[Voir le projet Chemins Spirituels](https://github.com/ddoghmane/chemins-spirituels)
+[Voir Chemins Spirituels](https://github.com/ddoghmane/chemins-spirituels)
 
-### 🧠 Quiz Développeur — Plateforme de quiz techniques
+### ZooManager — Gestion de zoo et biodiversité
+
+Application Full Stack avec un espace d'administration destiné aux équipes du zoo et un espace visiteurs consacré à la découverte des espèces et à la biodiversité.
+
+- Gestion des animaux et des données.
+- Gestion des accès selon les rôles.
+- Espace pédagogique destiné aux visiteurs.
+- Architecture frontend/backend.
+
+**Technologies :** React, TypeScript, Node.js, Express, MySQL, Redis.
+
+[Voir ZooManager](https://github.com/ddoghmane/ZooManager)
+
+### Quiz Développeur — Plateforme de quiz techniques
 
 Application web permettant de tester ses connaissances en programmation à travers différentes technologies et plusieurs niveaux de difficulté.
 
 - Inscription et authentification.
 - Questions à choix multiples.
-- Niveaux Junior, Intermédiaire et Expert.
+- Plusieurs niveaux de difficulté.
 - Correction et explications des réponses.
 - Historique des résultats.
 - Classement avec filtres par niveau.
@@ -64,18 +97,21 @@ Application web permettant de tester ses connaissances en programmation à trave
 
 **Technologies :** PHP, MySQL, HTML, CSS, JavaScript.
 
-[Voir le projet Quiz Développeur](https://github.com/ddoghmane/quiz-developpeur)
+[Voir Quiz Développeur](https://github.com/ddoghmane/quiz-developpeur)
 
-## 🛠️ Compétences techniques
+---
+
+## Compétences techniques
 
 **Frontend**
-- React, TypeScript, JavaScript
-- HTML5, CSS3
+- React, Vue.js, TypeScript, JavaScript
+- HTML5, CSS3, Tailwind CSS
 - Flutter, Dart
+- Leaflet
 
 **Backend**
 - Node.js, Express
-- PHP
+- PHP, Laravel
 - API REST
 - Socket.IO
 - Authentification JWT
@@ -90,18 +126,23 @@ Application web permettant de tester ses connaissances en programmation à trave
 - Docker
 - Linux, WSL
 - Postman
+- PHPUnit
 
-## 📚 Technologies que j'approfondis
+---
+
+## Technologies en approfondissement
 
 - NestJS et Prisma
 - PostgreSQL
 - Redis et BullMQ
 - DevOps et automatisation
-- Tests et architecture logicielle
+- Architecture logicielle et tests
 
-## 🎯 Mon objectif professionnel
+---
 
-Continuer à développer mes compétences Fullstack et contribuer à des projets concrets au sein d'une équipe de développement.
+## Objectif professionnel
+
+Continuer à développer mes compétences Full Stack et contribuer à des projets concrets au sein d'une équipe de développement.
 
 Je suis particulièrement intéressé par :
 - Le développement d'applications web et mobiles.
@@ -109,10 +150,13 @@ Je suis particulièrement intéressé par :
 - La gestion et la modélisation des données.
 - La qualité logicielle et la sécurité.
 
-## 📫 Contact
+---
+
+## Contact
 
 - GitHub : [@ddoghmane](https://github.com/ddoghmane)
 - E-mail : [doghmane.daoud@gmail.com](mailto:doghmane.daoud@gmail.com)
+- LinkedIn : [Mon profil LinkedIn](https://www.linkedin.com/in/daoud-doghmane-a68579198/)
 - Localisation : Marseille, France
 
 ---
