@@ -116,10 +116,12 @@ Application web permettant de tester ses connaissances en programmation à trave
 - Socket.IO
 - Authentification JWT
 
-**Bases de données**
-- MySQL, SQL
-- MongoDB
-- Redis
+**Bases de données et modélisation**
+- SQL : bonne maîtrise des requêtes, jointures et sous-requêtes.
+- MySQL et PostgreSQL : conception et gestion de bases relationnelles.
+- Merise : modélisation conceptuelle et logique (MCD, MLD, MPD).
+- MongoDB : modélisation et gestion de bases NoSQL.
+- Redis : stockage de données en mémoire.
 
 **Outils et environnement**
 - Git, GitHub
